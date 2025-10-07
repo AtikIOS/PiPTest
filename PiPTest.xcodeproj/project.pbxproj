@@ -6,30 +6,51 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BE0B6E9F2E954644006BFBEB /* AVPIPKitRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E832E954644006BFBEB /* AVPIPKitRenderer.swift */; };
+		BE0B6EA02E954644006BFBEB /* AVPIPKitUsable.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E842E954644006BFBEB /* AVPIPKitUsable.swift */; };
+		BE0B6EA12E954644006BFBEB /* AVPIPKitUsable+UIKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E852E954644006BFBEB /* AVPIPKitUsable+UIKit.swift */; };
+		BE0B6EA22E954644006BFBEB /* AVPIPKitVideoController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E862E954644006BFBEB /* AVPIPKitVideoController.swift */; };
+		BE0B6EA32E954644006BFBEB /* AVPIPKitVideoProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E872E954644006BFBEB /* AVPIPKitVideoProvider.swift */; };
+		BE0B6EA42E954644006BFBEB /* UIView+Associated.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E892E954644006BFBEB /* UIView+Associated.swift */; };
+		BE0B6EA52E954644006BFBEB /* UIViewController+Associated.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E8A2E954644006BFBEB /* UIViewController+Associated.swift */; };
+		BE0B6EA62E954644006BFBEB /* UIWindow+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E8B2E954644006BFBEB /* UIWindow+Extension.swift */; };
+		BE0B6EA72E954644006BFBEB /* KeyboardObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E8D2E954644006BFBEB /* KeyboardObserver.swift */; };
+		BE0B6EA82E954644006BFBEB /* PIPKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E8E2E954644006BFBEB /* PIPKit.swift */; };
+		BE0B6EA92E954644006BFBEB /* PIPKitEventDispatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E8F2E954644006BFBEB /* PIPKitEventDispatcher.swift */; };
+		BE0B6EAA2E954644006BFBEB /* PIPUsable.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E902E954644006BFBEB /* PIPUsable.swift */; };
+		BE0B6EAB2E954644006BFBEB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E932E954644006BFBEB /* AppDelegate.swift */; };
+		BE0B6EAC2E954644006BFBEB /* PiPTest.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E9A2E954644006BFBEB /* PiPTest.xcdatamodeld */; };
+		BE0B6EAD2E954644006BFBEB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E9B2E954644006BFBEB /* SceneDelegate.swift */; };
+		BE0B6EAE2E954644006BFBEB /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0B6E9C2E954644006BFBEB /* ViewController.swift */; };
+		BE0B6EAF2E954644006BFBEB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BE0B6E942E954644006BFBEB /* Assets.xcassets */; };
+		BE0B6EB12E954644006BFBEB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BE0B6E972E954644006BFBEB /* LaunchScreen.storyboard */; };
+		BE0B6EB22E954644006BFBEB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BE0B6E992E954644006BFBEB /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BE0B6E452E953D3A006BFBEB /* PiPTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PiPTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE0B6E832E954644006BFBEB /* AVPIPKitRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVPIPKitRenderer.swift; sourceTree = "<group>"; };
+		BE0B6E842E954644006BFBEB /* AVPIPKitUsable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVPIPKitUsable.swift; sourceTree = "<group>"; };
+		BE0B6E852E954644006BFBEB /* AVPIPKitUsable+UIKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AVPIPKitUsable+UIKit.swift"; sourceTree = "<group>"; };
+		BE0B6E862E954644006BFBEB /* AVPIPKitVideoController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVPIPKitVideoController.swift; sourceTree = "<group>"; };
+		BE0B6E872E954644006BFBEB /* AVPIPKitVideoProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVPIPKitVideoProvider.swift; sourceTree = "<group>"; };
+		BE0B6E892E954644006BFBEB /* UIView+Associated.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+Associated.swift"; sourceTree = "<group>"; };
+		BE0B6E8A2E954644006BFBEB /* UIViewController+Associated.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Associated.swift"; sourceTree = "<group>"; };
+		BE0B6E8B2E954644006BFBEB /* UIWindow+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIWindow+Extension.swift"; sourceTree = "<group>"; };
+		BE0B6E8D2E954644006BFBEB /* KeyboardObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardObserver.swift; sourceTree = "<group>"; };
+		BE0B6E8E2E954644006BFBEB /* PIPKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PIPKit.swift; sourceTree = "<group>"; };
+		BE0B6E8F2E954644006BFBEB /* PIPKitEventDispatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PIPKitEventDispatcher.swift; sourceTree = "<group>"; };
+		BE0B6E902E954644006BFBEB /* PIPUsable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PIPUsable.swift; sourceTree = "<group>"; };
+		BE0B6E932E954644006BFBEB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BE0B6E942E954644006BFBEB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BE0B6E952E954644006BFBEB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BE0B6E962E954644006BFBEB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		BE0B6E982E954644006BFBEB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		BE0B6E9B2E954644006BFBEB /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		BE0B6E9C2E954644006BFBEB /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		BE0B6E9E2E954644006BFBEB /* PiPTest.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PiPTest.xcdatamodel; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		BE0B6E5A2E953D3C006BFBEB /* Exceptions for "PiPTest" folder in "PiPTest" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = BE0B6E442E953D3A006BFBEB /* PiPTest */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		BE0B6E472E953D3A006BFBEB /* PiPTest */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				BE0B6E5A2E953D3C006BFBEB /* Exceptions for "PiPTest" folder in "PiPTest" target */,
-			);
-			path = PiPTest;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		BE0B6E422E953D3A006BFBEB /* Frameworks */ = {
@@ -45,7 +66,7 @@
 		BE0B6E3C2E953D3A006BFBEB = {
 			isa = PBXGroup;
 			children = (
-				BE0B6E472E953D3A006BFBEB /* PiPTest */,
+				BE0B6E9D2E954644006BFBEB /* PiPTest */,
 				BE0B6E462E953D3A006BFBEB /* Products */,
 			);
 			sourceTree = "<group>";
@@ -56,6 +77,65 @@
 				BE0B6E452E953D3A006BFBEB /* PiPTest.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		BE0B6E882E954644006BFBEB /* AVPIPKit */ = {
+			isa = PBXGroup;
+			children = (
+				BE0B6E832E954644006BFBEB /* AVPIPKitRenderer.swift */,
+				BE0B6E842E954644006BFBEB /* AVPIPKitUsable.swift */,
+				BE0B6E852E954644006BFBEB /* AVPIPKitUsable+UIKit.swift */,
+				BE0B6E862E954644006BFBEB /* AVPIPKitVideoController.swift */,
+				BE0B6E872E954644006BFBEB /* AVPIPKitVideoProvider.swift */,
+			);
+			path = AVPIPKit;
+			sourceTree = "<group>";
+		};
+		BE0B6E8C2E954644006BFBEB /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				BE0B6E892E954644006BFBEB /* UIView+Associated.swift */,
+				BE0B6E8A2E954644006BFBEB /* UIViewController+Associated.swift */,
+				BE0B6E8B2E954644006BFBEB /* UIWindow+Extension.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		BE0B6E912E954644006BFBEB /* PIPKit */ = {
+			isa = PBXGroup;
+			children = (
+				BE0B6E8D2E954644006BFBEB /* KeyboardObserver.swift */,
+				BE0B6E8E2E954644006BFBEB /* PIPKit.swift */,
+				BE0B6E8F2E954644006BFBEB /* PIPKitEventDispatcher.swift */,
+				BE0B6E902E954644006BFBEB /* PIPUsable.swift */,
+			);
+			path = PIPKit;
+			sourceTree = "<group>";
+		};
+		BE0B6E922E954644006BFBEB /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				BE0B6E882E954644006BFBEB /* AVPIPKit */,
+				BE0B6E8C2E954644006BFBEB /* Extension */,
+				BE0B6E912E954644006BFBEB /* PIPKit */,
+			);
+			path = Classes;
+			sourceTree = "<group>";
+		};
+		BE0B6E9D2E954644006BFBEB /* PiPTest */ = {
+			isa = PBXGroup;
+			children = (
+				BE0B6E922E954644006BFBEB /* Classes */,
+				BE0B6E932E954644006BFBEB /* AppDelegate.swift */,
+				BE0B6E942E954644006BFBEB /* Assets.xcassets */,
+				BE0B6E952E954644006BFBEB /* Info.plist */,
+				BE0B6E972E954644006BFBEB /* LaunchScreen.storyboard */,
+				BE0B6E992E954644006BFBEB /* Main.storyboard */,
+				BE0B6E9A2E954644006BFBEB /* PiPTest.xcdatamodeld */,
+				BE0B6E9B2E954644006BFBEB /* SceneDelegate.swift */,
+				BE0B6E9C2E954644006BFBEB /* ViewController.swift */,
+			);
+			path = PiPTest;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -72,9 +152,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				BE0B6E472E953D3A006BFBEB /* PiPTest */,
 			);
 			name = PiPTest;
 			packageProductDependencies = (
@@ -122,6 +199,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BE0B6EAF2E954644006BFBEB /* Assets.xcassets in Resources */,
+				BE0B6EB12E954644006BFBEB /* LaunchScreen.storyboard in Resources */,
+				BE0B6EB22E954644006BFBEB /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,10 +212,45 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BE0B6E9F2E954644006BFBEB /* AVPIPKitRenderer.swift in Sources */,
+				BE0B6EA02E954644006BFBEB /* AVPIPKitUsable.swift in Sources */,
+				BE0B6EA12E954644006BFBEB /* AVPIPKitUsable+UIKit.swift in Sources */,
+				BE0B6EA22E954644006BFBEB /* AVPIPKitVideoController.swift in Sources */,
+				BE0B6EA32E954644006BFBEB /* AVPIPKitVideoProvider.swift in Sources */,
+				BE0B6EA42E954644006BFBEB /* UIView+Associated.swift in Sources */,
+				BE0B6EA52E954644006BFBEB /* UIViewController+Associated.swift in Sources */,
+				BE0B6EA62E954644006BFBEB /* UIWindow+Extension.swift in Sources */,
+				BE0B6EA72E954644006BFBEB /* KeyboardObserver.swift in Sources */,
+				BE0B6EA82E954644006BFBEB /* PIPKit.swift in Sources */,
+				BE0B6EA92E954644006BFBEB /* PIPKitEventDispatcher.swift in Sources */,
+				BE0B6EAA2E954644006BFBEB /* PIPUsable.swift in Sources */,
+				BE0B6EAB2E954644006BFBEB /* AppDelegate.swift in Sources */,
+				BE0B6EAC2E954644006BFBEB /* PiPTest.xcdatamodeld in Sources */,
+				BE0B6EAD2E954644006BFBEB /* SceneDelegate.swift in Sources */,
+				BE0B6EAE2E954644006BFBEB /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		BE0B6E972E954644006BFBEB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				BE0B6E962E954644006BFBEB /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		BE0B6E992E954644006BFBEB /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				BE0B6E982E954644006BFBEB /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		BE0B6E5C2E953D3C006BFBEB /* Debug */ = {
@@ -145,6 +260,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6A3422XNLB;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = PiPTest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -157,7 +273,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = thirdcode.PiPTest;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thirdwebsolution.closely;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -172,6 +288,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6A3422XNLB;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = PiPTest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -184,7 +301,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = thirdcode.PiPTest;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thirdwebsolution.closely;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -333,6 +450,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		BE0B6E9A2E954644006BFBEB /* PiPTest.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				BE0B6E9E2E954644006BFBEB /* PiPTest.xcdatamodel */,
+			);
+			currentVersion = BE0B6E9E2E954644006BFBEB /* PiPTest.xcdatamodel */;
+			path = PiPTest.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = BE0B6E3D2E953D3A006BFBEB /* Project object */;
 }
